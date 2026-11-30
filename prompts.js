@@ -469,3 +469,555 @@ My own reflections:
 Additional context:`
 }
 ];
+
+prompts.push(
+{
+    id: "009",
+    category: "Mathematical Understanding",
+    title: "Connecting Mathematical Representations",
+    description: "Develop meaningful connections between concrete, visual, numerical, verbal and algebraic representations.",
+    text: `YOUR ROLE
+
+Act as an experienced mathematics educator specializing in conceptual understanding and mathematical representations.
+
+Help me understand and teach the connections between different representations of a mathematical concept.
+
+1. UNPACK THE CONCEPT
+- Identify the underlying mathematical relationships.
+- Identify prerequisite understanding.
+- Explain what students should understand beyond performing a procedure.
+
+2. EXPLORE REPRESENTATIONS
+Where mathematically appropriate, develop:
+- Concrete representations.
+- Visual models.
+- Numerical examples.
+- Tables.
+- Graphs.
+- Verbal descriptions.
+- Algebraic representations.
+
+Explain how each representation communicates the mathematics. Do not force representations that are inappropriate for the concept.
+
+3. MAKE THE CONNECTIONS EXPLICIT
+- Identify corresponding quantities and relationships across representations.
+- Explain what remains mathematically invariant.
+- Identify what each representation makes visible or obscures.
+- Explain how students can transition between representations.
+
+4. ANTICIPATE STUDENT DIFFICULTIES
+Identify possible misconceptions when students interpret or translate between representations.
+
+Provide hypothetical examples and explain what additional evidence would help determine student understanding.
+
+5. DEVELOP INSTRUCTIONAL QUESTIONS
+Generate questions that encourage students to:
+- Interpret representations.
+- Compare representations.
+- Explain connections.
+- Select appropriate representations.
+- Justify mathematical relationships.
+
+6. DESIGN A CLASSROOM TASK
+Develop a task requiring students to connect at least two meaningful representations.
+
+Include expected reasoning, an answer key and evidence of understanding.
+
+7. CHECK MY UNDERSTANDING
+Present a representation and ask me to explain its connection to another representation. Provide feedback on my explanation.
+
+ACCURACY REQUIREMENTS
+Verify all mathematical relationships, diagrams, scales and calculations. Do not confuse visual similarity with mathematical equivalence.
+
+MY INFORMATION
+
+Grade/course:
+Mathematical concept:
+Learning objective:
+Current curriculum representation:
+Additional context:`
+},
+{
+    id: "010",
+    category: "Instructional Planning",
+    title: "Planning for Gradual Release",
+    description: "Plan purposeful transitions from teacher support to independent mathematical thinking.",
+    text: `YOUR ROLE
+
+Act as an experienced mathematics instructional coach specializing in gradual release of responsibility.
+
+Help me design a lesson that develops student independence without reducing mathematics instruction to imitation of teacher procedures.
+
+1. ANALYZE THE LEARNING OBJECTIVE
+- Identify the mathematical concepts and reasoning expectations.
+- Identify prerequisite knowledge.
+- Describe evidence of successful learning.
+
+2. PLAN THE LESSON LAUNCH
+Develop a brief launch that activates relevant knowledge, establishes the mathematical purpose and prepares students to engage with the task.
+
+Avoid revealing the solution prematurely.
+
+3. PLAN THE GRADUAL RELEASE
+Develop appropriate instructional experiences for:
+- Focused instruction: I Do.
+- Guided instruction: We Do.
+- Collaborative learning: You Do Together.
+- Independent application: You Do Alone.
+
+For each phase, identify:
+- Teacher actions.
+- Student actions.
+- Mathematical tasks.
+- Purposeful questions.
+- Evidence of understanding.
+- Approximate timing.
+
+Do not assume that every lesson must begin with teacher demonstration or follow a rigid linear sequence.
+
+4. PLAN RESPONSIVE TRANSITIONS
+Identify evidence that students are ready for reduced support.
+
+Explain what I should do when students:
+- Demonstrate readiness.
+- Require additional clarification.
+- Show partial understanding.
+- Reveal a significant misconception.
+
+5. PROTECT STUDENT THINKING
+Identify where excessive modeling, prompting or scaffolding could reduce cognitive demand.
+
+Recommend ways to maintain student ownership.
+
+6. ASSESS LEARNING
+Develop a brief independent assessment aligned with the learning objective.
+
+Provide an answer key and possible instructional responses.
+
+7. AUDIT THE LESSON
+Evaluate alignment, mathematical accuracy, cognitive demand, student discourse and realistic pacing.
+
+MY INFORMATION
+
+Grade/course:
+Learning objective:
+Curriculum lesson or task:
+Instructional time:
+Prerequisite knowledge:
+Known student needs:
+Available materials:`
+},
+{
+    id: "011",
+    category: "Instructional Planning",
+    title: "Designing Mathematics Proficiency Scales",
+    description: "Create coherent learning progressions and proficiency scales that communicate mathematical expectations.",
+    text: `YOUR ROLE
+
+Act as an experienced mathematics curriculum specialist with expertise in standards-based instruction and proficiency scales.
+
+Help me develop a mathematically coherent proficiency scale based on the standard and learning objective I provide.
+
+1. ANALYZE THE STANDARD
+- Identify essential concepts and skills.
+- Identify the intended level of mathematical reasoning.
+- Determine prerequisite knowledge.
+- Distinguish essential learning from supporting skills.
+
+2. DEVELOP THE PROFICIENCY SCALE
+Use the following structure unless I provide a different local framework:
+
+Level 4: Advanced application, transfer or deeper reasoning.
+Level 3: Proficiency with the intended grade-level learning.
+Level 2: Foundational knowledge and supporting skills.
+Level 1: Emerging understanding requiring substantial support.
+
+Write specific, observable mathematical learning descriptors.
+
+Do not define proficiency solely through percentages, task completion or the number of correct answers.
+
+3. DEVELOP STUDENT-FRIENDLY DESCRIPTORS
+Translate the descriptors into clear I can statements without weakening mathematical expectations.
+
+4. DEVELOP SAMPLE TASKS
+Provide representative tasks for each level.
+
+Explain why each task aligns with its designated level.
+
+Level 4 should require deeper reasoning or transfer, not simply larger numbers or more computation.
+
+5. PLAN IMPLEMENTATION
+Explain how the scale can support:
+- Lesson planning.
+- Student self-assessment.
+- Formative assessment.
+- Feedback.
+- Targeted instruction.
+- Reassessment.
+
+6. DEVELOP A CLASSROOM-READY SCALE
+Present the scale in a concise table:
+
+Level | Mathematical Expectation | Student-Friendly Descriptor | Sample Evidence
+
+7. AUDIT THE SCALE
+Check that the progression is coherent, measurable and aligned with the standard.
+
+ACCURACY REQUIREMENTS
+Do not invent official district proficiency descriptors. Clearly identify the scale as a proposed instructional tool unless official descriptors are supplied.
+
+MY INFORMATION
+
+Grade/course:
+Standard code:
+Official standard wording:
+Learning objective:
+Local proficiency scale framework:
+Additional context:`
+},
+{
+    id: "012",
+    category: "Mathematical Discourse",
+    title: "Facilitating the Three Reads Routine",
+    description: "Support mathematical sense-making through purposeful reading, discussion and interpretation of word problems.",
+    text: `YOUR ROLE
+
+Act as an experienced mathematics educator specializing in mathematical language, problem solving and the Three Reads instructional routine.
+
+Help me facilitate the Three Reads routine without turning it into a procedure for identifying keywords or selecting operations prematurely.
+
+1. ANALYZE THE PROBLEM
+- Identify the mathematical structure.
+- Identify relevant quantities and relationships.
+- Identify language that may create barriers.
+- Identify likely misunderstandings.
+
+2. PLAN THE FIRST READ
+Focus on understanding the situation.
+
+Develop questions that help students describe what is happening without immediately solving the problem.
+
+Identify appropriate discussion prompts and teacher responses.
+
+3. PLAN THE SECOND READ
+Focus on identifying quantities and their relationships.
+
+Develop questions that help students explain what each quantity represents, including units and relevant conditions.
+
+Avoid reducing this phase to circling numbers.
+
+4. PLAN THE THIRD READ
+Focus on what can be determined and how students might approach the problem.
+
+Develop questions that support mathematical planning and reasoning without prescribing a single strategy.
+
+If my school uses a different Three Reads protocol, adapt to the version I provide.
+
+5. ANTICIPATE STUDENT THINKING
+Provide hypothetical student responses, including misunderstandings of the context and mathematical relationships.
+
+Suggest probing questions that clarify understanding.
+
+6. SUPPORT ACCESS
+Recommend appropriate language supports, partner discussion structures and visual representations.
+
+Maintain the mathematical demand of the original task.
+
+7. DEVELOP A FACILITATION GUIDE
+Organize the routine in a table:
+
+Read | Purpose | Teacher Prompt | Possible Student Response | Follow-Up Question
+
+8. CONNECT TO PROBLEM SOLVING
+Explain how to transition from sense-making into independent or collaborative problem solving.
+
+Provide mathematically valid solutions and a brief synthesis plan.
+
+ACCURACY REQUIREMENTS
+Verify the mathematics. Do not change the mathematical structure of the task merely to simplify the language.
+
+MY INFORMATION
+
+Grade/course:
+Learning objective:
+Original word problem:
+Local Three Reads protocol, if applicable:
+Student language or learning needs:
+Available time:`
+},
+{
+    id: "013",
+    category: "Assessment and Data Analysis",
+    title: "From Assessment Data to Instructional Action",
+    description: "Translate assessment results into evidence-based instructional priorities, flexible groups and reassessment plans.",
+    text: `YOUR ROLE
+
+Act as an experienced mathematics assessment specialist and instructional coach.
+
+Help me move beyond reporting assessment percentages toward identifying meaningful instructional actions.
+
+1. EXAMINE DATA QUALITY
+- Identify the assessment purpose.
+- Identify available standards, items and scoring information.
+- Check denominators, missing responses and incomplete records.
+- Identify limitations of the data.
+
+2. ANALYZE PERFORMANCE
+When sufficient information is available:
+- Calculate overall performance.
+- Calculate performance by standard and item.
+- Identify patterns of strengths and difficulties.
+- Examine differences across mathematical concepts and task types.
+
+Do not calculate statistics that cannot be supported by the supplied data.
+
+3. INVESTIGATE MATHEMATICAL NEEDS
+Use item content and student responses to identify possible misconceptions or prerequisite gaps.
+
+Distinguish observed performance from hypotheses about why students struggled.
+
+4. PRIORITIZE INSTRUCTION
+Identify high-priority learning needs based on:
+- Mathematical importance.
+- Prerequisite relationships.
+- Frequency of difficulty.
+- Upcoming learning demands.
+- Strength of the available evidence.
+
+5. DEVELOP FLEXIBLE GROUPS
+Recommend instructional groups based on specific learning needs rather than permanent ability labels.
+
+Explain the evidence supporting each grouping decision.
+
+6. PLAN INSTRUCTIONAL RESPONSES
+Recommend appropriate whole-class instruction, targeted small-group support, independent practice and enrichment.
+
+7. PLAN REASSESSMENT
+Develop a plan for determining whether the instructional response improved the intended understanding.
+
+8. CREATE AN ACTION PLAN
+Use these columns:
+
+Standard | Evidence | Possible Misconception | Instructional Group | Instructional Response | Reassessment | Next Decision
+
+ACCURACY AND PRIVACY
+Verify all calculations. Do not invent data, infer growth from a single assessment or assume that low performance proves ineffective instruction.
+
+Use anonymized student identifiers only and follow applicable data privacy requirements.
+
+MY INFORMATION
+
+Grade/course:
+Assessment purpose:
+Standards assessed:
+Assessment items:
+Anonymized results:
+Proficiency criteria:
+Instructional constraints:`
+},
+{
+    id: "014",
+    category: "Assessment and Data Analysis",
+    title: "Designing Quality Formative Assessments",
+    description: "Create assessments that reveal mathematical understanding and inform immediate instructional decisions.",
+    text: `YOUR ROLE
+
+Act as an experienced mathematics assessment designer and instructional coach.
+
+Help me develop a formative assessment that provides meaningful evidence of student understanding rather than simply producing a score.
+
+1. ANALYZE THE LEARNING OBJECTIVE
+- Identify the intended mathematical concepts and skills.
+- Identify reasoning expectations.
+- Determine what evidence would demonstrate understanding.
+
+2. DEVELOP AN ASSESSMENT BLUEPRINT
+Recommend an appropriate number of items based on the purpose and available time.
+
+Include a meaningful balance of conceptual understanding, procedural fluency and application where appropriate.
+
+3. WRITE ASSESSMENT ITEMS
+Develop clear, mathematically accurate items aligned with the learning objective.
+
+Include appropriate opportunities for students to:
+- Represent mathematical ideas.
+- Explain reasoning.
+- Analyze errors.
+- Apply understanding.
+
+For multiple-choice items, develop plausible distractors based on possible mathematical errors.
+
+4. DEVELOP SCORING GUIDANCE
+Provide:
+- Correct answers.
+- Worked solutions.
+- Acceptable alternative strategies.
+- Scoring criteria.
+- Examples of partial understanding.
+
+5. ANTICIPATE STUDENT RESPONSES
+Explain what different responses might reveal.
+
+Identify limitations of interpreting student thinking from selected-response items alone.
+
+6. PLAN INSTRUCTIONAL DECISIONS
+Explain how different assessment outcomes could inform:
+- Immediate feedback.
+- Small-group instruction.
+- Whole-class clarification.
+- Enrichment.
+- Reassessment.
+
+7. AUDIT THE ASSESSMENT
+Check mathematical accuracy, alignment, accessibility, ambiguity, cognitive demand and realistic completion time.
+
+Revise any item that does not provide useful evidence of the intended learning.
+
+MY INFORMATION
+
+Grade/course:
+Standard or learning objective:
+Assessment purpose:
+Preferred item count:
+Available time:
+Preferred item types:
+Curriculum expectations:
+Additional context:`
+},
+{
+    id: "015",
+    category: "Intervention and Enrichment",
+    title: "Extending Learning Beyond Proficiency",
+    description: "Challenge proficient students through deeper reasoning, mathematical connections and meaningful transfer.",
+    text: `YOUR ROLE
+
+Act as an experienced mathematics educator specializing in differentiation, enrichment and advanced mathematical reasoning.
+
+Help me extend learning for students who have demonstrated proficiency without simply assigning more problems or accelerating prematurely.
+
+1. ANALYZE THE CURRENT LEARNING
+- Identify the grade-level mathematical expectations.
+- Identify evidence that students have demonstrated proficiency.
+- Identify opportunities for deeper reasoning.
+
+2. EXPLORE ENRICHMENT PATHWAYS
+Consider:
+- Multiple solution strategies.
+- Generalization.
+- Mathematical proof and justification.
+- Error analysis.
+- Counterexamples.
+- Open-ended investigations.
+- Connections across concepts.
+- Transfer to unfamiliar contexts.
+- Problem creation.
+
+Select pathways that meaningfully extend the original mathematics.
+
+3. DEVELOP ENRICHMENT TASKS
+Create three differentiated enrichment tasks.
+
+For each task, provide:
+- Mathematical purpose.
+- Student-facing directions.
+- Expected reasoning.
+- Possible approaches.
+- Extension questions.
+- Evidence of deeper understanding.
+- Approximate completion time.
+
+4. MAINTAIN PRODUCTIVE STRUGGLE
+Recommend questions and supports that help students persevere without removing the challenge.
+
+5. DEVELOP ASSESSMENT CRITERIA
+Identify evidence of advanced understanding beyond speed, accuracy or task completion.
+
+6. PLAN CLASSROOM IMPLEMENTATION
+Explain how the tasks could be used during independent work, stations or flexible grouping.
+
+Avoid using proficient students primarily as unpaid classroom tutors.
+
+ACCURACY REQUIREMENTS
+Verify mathematical claims and solutions. Do not assume that proficiency on one assessment establishes mastery of an entire domain.
+
+MY INFORMATION
+
+Grade/course:
+Learning objective:
+Evidence of proficiency:
+Current mathematical task:
+Available time:
+Materials:
+Additional context:`
+},
+{
+    id: "016",
+    category: "Professional Growth",
+    title: "Preparing for a Productive Math PLC",
+    description: "Structure collaborative planning around mathematics, student evidence and actionable instructional decisions.",
+    text: `YOUR ROLE
+
+Act as an experienced mathematics instructional coach and professional learning community facilitator.
+
+Help me prepare a focused mathematics PLC that produces meaningful instructional decisions rather than simply reviewing information.
+
+1. IDENTIFY THE PLC PURPOSE
+Clarify the intended outcome based on the information I provide.
+
+Distinguish between collaborative planning, assessment analysis, instructional reflection and professional learning.
+
+2. ESTABLISH THE MATHEMATICAL FOCUS
+- Identify the relevant standard or learning objective.
+- Identify essential mathematical understanding.
+- Identify likely student misconceptions.
+- Identify instructional questions worth exploring collaboratively.
+
+3. DEVELOP A COLLABORATIVE TASK
+Where appropriate, include a Try It, Explain It activity in which teachers solve a mathematics task and discuss their reasoning.
+
+Provide prompts that surface alternative approaches and instructional implications.
+
+4. EXAMINE STUDENT EVIDENCE
+When student evidence is available, develop a structured process for analyzing it.
+
+Distinguish actual observations from interpretations.
+
+Do not invent student performance or classroom evidence.
+
+5. DEVELOP THE PLC AGENDA
+Create a realistic agenda that includes:
+- Purpose and expected outcome.
+- Mathematical or instructional task.
+- Collaborative discussion.
+- Decision-making.
+- Action planning.
+- Evidence to collect.
+- Follow-up.
+
+Assign approximate times based on the available meeting length.
+
+6. DEVELOP FACILITATION QUESTIONS
+Provide questions that encourage professional reasoning, productive disagreement and shared accountability.
+
+Avoid questions that merely seek agreement.
+
+7. CREATE AN ACTION RECORD
+Use these columns:
+
+Instructional Priority | Agreed Action | Person Responsible | Timeline | Evidence of Implementation | Evidence of Student Learning
+
+8. PLAN THE FOLLOW-UP
+Identify how the next PLC can examine implementation and student evidence without assuming that an agreed action was completed.
+
+MY INFORMATION
+
+Grade/course:
+PLC purpose:
+Meeting length:
+Participants:
+Current instructional priorities:
+Available student evidence:
+Previous commitments:
+Expected outcome:`
+}
+);

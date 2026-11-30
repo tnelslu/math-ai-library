@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Prompts | The Math Teacher's AI Library</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        header {
+            padding: 40px 20px;
+        }
+
+        nav {
+            background: #152d38;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+            margin: 5px 15px;
+            font-size: 15px;
+        }
+
+        .search-box {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 14px;
+            font-size: 16px;
+            border: 1px solid #aaa;
+            border-radius: 8px;
+            margin: 8px 0 18px;
+        }
+
+        .quick-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .quick-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            border-top: 4px solid #d8b66b;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        .quick-card h2 {
+            font-size: 23px;
+            line-height: 1.4;
+            margin: 10px 0;
+        }
+
+        .prompt-label {
+            color: #806326;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .prompt-text {
+            width: 100%;
+            height: 260px;
+            box-sizing: border-box;
+            padding: 15px;
+            background: #faf9f6;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font: 15px/1.6 Arial, sans-serif;
+            resize: vertical;
+        }
+
+        .action-button {
+            display: inline-block;
+            background: #152d38;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 15px;
+            cursor: pointer;
+            margin: 10px 0;
+        }
+
+        .action-button:hover {
+            background: #28505e;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+            padding: 10px 0;
+        }
+
+        .copy-status {
+            color: #246b48;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .copy-status:empty {
+            display: none;
+        }
+
+        .notice {
+            background: #eee8d8;
+            border-left: 4px solid #d8b66b;
+            padding: 25px;
+            margin: 30px 0;
+        }
+
+        #result-count {
+            color: #52616a;
+            font-size: 14px;
+        }
+
+        @media (max-width: 700px) {
+            .quick-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="library.html">Super Prompts</a>
+    <a href="quick-prompts.html">Quick Prompts</a>
+    <a href="getting-started.html">Getting Started</a>
+</nav>
+
+<header>
+    <h1>Quick Prompts</h1>
+    <p>Less preparation time. More purposeful thinking.</p>
+</header>
+
+<main>
+
+    <h2>Small Prompts. Meaningful Instructional Decisions.</h2>
+
+    <p>Not every instructional question requires a comprehensive analysis. These short, focused prompts are designed for everyday mathematics teaching, planning and reflection.</p>
+
+    <p>Choose a prompt, copy it into your preferred approved AI tool, add your lesson information and continue the conversation as needed.</p>
+
+    <label for="search">Search Quick Prompts</label>
+
+    <input
+        type="search"
+        id="search"
+        class="search-box"
+        placeholder="Try exit ticket, small group, questioning..."
+    >
+
+    <label for="category">Filter by category</label>
+
+    <select id="category" class="search-box">
+        <option value="All">All Categories</option>
+        <option value="Mathematical Understanding">Mathematical Understanding</option>
+        <option value="Instructional Planning">Instructional Planning</option>
+        <option value="Mathematical Discourse">Mathematical Discourse</option>
+        <option value="Assessment and Data Analysis">Assessment and Data Analysis</option>
+        <option value="Intervention and Enrichment">Intervention and Enrichment</option>
+        <option value="Professional Growth">Professional Growth</option>
+    </select>
+
+    <p id="result-count" aria-live="polite"></p>
+
+    <div id="prompt-container" class="quick-grid"></div>
+
+    <div class="notice">
+
+        <h2>Need a Deeper Analysis?</h2>
+
+        <p>Our comprehensive super prompts provide structured mathematical analysis, instructional planning, anticipated student thinking and opportunities for professional reflection.</p>
+
+        <a class="action-button" href="library.html">
+            Explore Super Prompts
+        </a>
+
+    </div>
+
+    <div class="notice">
+
+        <h2>Have a Prompt Idea?</h2>
+
+        <p>Suggest a new quick prompt, request a comprehensive super prompt or share feedback on the library.</p>
+
+        <a class="action-button"
+           href="https://docs.google.com/forms/d/e/1FAIpQLScvKnD9276vjFB57lrhirbUpwFJIxJho_HtRpOqYlxjYPfagg/viewform"
+           target="_blank"
+           rel="noopener noreferrer">
+            Share Feedback or Request a Prompt
+        </a>
+
+    </div>
+
+    <h3>Responsible AI Use</h3>
+
+    <p>Verify mathematical accuracy, protect student privacy, follow district policies and use professional judgment when evaluating AI-generated responses.</p>
+
+</main>
+
+<footer>
+    <p>The Math Teacher's AI Library</p>
+    <p>Created by Tashalie Nelson Sleugh</p>
+    <p>Free access for mathematics educators.</p>
+</footer>
+
+<script src="quick-prompts.js"></script>
+
+<script>
+
+const container = document.getElementById("prompt-container");
+const search = document.getElementById("search");
+const category = document.getElementById("category");
+const resultCount = document.getElementById("result-count");
+
+function renderQuickPrompts() {
+
+    const term = search.value.toLowerCase().trim();
+    const selected = category.value;
+
+    const filtered = quickPrompts.filter(prompt => {
+
+        const categoryMatch =
+            selected === "All" ||
+            prompt.category === selected;
+
+        const searchableText = [
+            prompt.title,
+            prompt.description,
+            prompt.category,
+            prompt.text
+        ].join(" ").toLowerCase();
+
+        return categoryMatch &&
+            searchableText.includes(term);
+
+    });
+
+    container.replaceChildren();
+
+    resultCount.textContent =
+        filtered.length + " quick prompt" +
+        (filtered.length === 1 ? "" : "s") +
+        " available";
+
+    if (filtered.length === 0) {
+
+        const message = document.createElement("p");
+
+        message.textContent =
+            "No matching prompts. Try another search or category.";
+
+        container.appendChild(message);
+
+        return;
+    }
+
+    filtered.forEach(prompt => {
+
+        const card = document.createElement("article");
+        card.className = "quick-card";
+
+        const label = document.createElement("div");
+        label.className = "prompt-label";
+
+        label.textContent =
+            prompt.id + " | " + prompt.category;
+
+        const title = document.createElement("h2");
+        title.textContent = prompt.title;
+
+        const description = document.createElement("p");
+        description.textContent = prompt.description;
+
+        const button = document.createElement("button");
+        button.className = "action-button";
+        button.type = "button";
+        button.textContent = "Copy Quick Prompt";
+
+        const status = document.createElement("p");
+        status.className = "copy-status";
+        status.setAttribute("role", "status");
+
+        const details = document.createElement("details");
+
+        const summary = document.createElement("summary");
+        summary.textContent = "Read Prompt";
+
+        const textarea = document.createElement("textarea");
+        textarea.className = "prompt-text";
+        textarea.value = prompt.text;
+        textarea.readOnly = true;
+
+        textarea.setAttribute(
+            "aria-label",
+            prompt.title + " quick prompt"
+        );
+
+        details.append(summary, textarea);
+
+        button.addEventListener("click", async () => {
+
+            try {
+
+                await navigator.clipboard.writeText(
+                    prompt.text
+                );
+
+                status.textContent = "Prompt copied!";
+
+            } catch (error) {
+
+                details.open = true;
+                textarea.focus();
+                textarea.select();
+
+                status.textContent =
+                    "Press Ctrl+C or Command+C to copy.";
+
+            }
+
+        });
+
+        card.append(
+            label,
+            title,
+            description,
+            button,
+            status,
+            details
+        );
+
+        container.appendChild(card);
+
+    });
+
+}
+
+search.addEventListener("input", renderQuickPrompts);
+category.addEventListener("change", renderQuickPrompts);
+
+renderQuickPrompts();
+
+</script>
+
+</body>
+</html>

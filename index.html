@@ -5,40 +5,290 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Math Teacher's AI Library</title>
-    
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        header {
+            padding: 45px 20px;
+        }
+
+        nav {
+            background: #152d38;
+            padding: 15px;
+            text-align: center;
+            border-bottom: 1px solid #49606a;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+            margin: 5px 15px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #d8b66b;
+        }
+
+        .eyebrow {
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #d8b66b;
+            margin-bottom: 15px;
+        }
+
+        .intro {
+            max-width: 850px;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .category-card {
+            display: block;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            border-top: 4px solid #d8b66b;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            color: #152d38;
+            text-decoration: none;
+            transition: transform 0.2s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .category-card:focus-visible {
+            outline: 3px solid #806326;
+            outline-offset: 4px;
+        }
+
+        .category-card h3 {
+            margin: 10px 0;
+        }
+
+        .category-card p {
+            font-size: 15px;
+            font-weight: normal;
+        }
+
+        .category-icon {
+            font-size: 28px;
+        }
+
+        .category-count {
+            color: #806326;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .action-button {
+            display: inline-block;
+            background: #152d38;
+            color: white;
+            padding: 13px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .featured {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 5px solid #d8b66b;
+            margin: 35px 0;
+        }
+
+        .notice {
+            background: #eee8d8;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        .section-label {
+            color: #806326;
+            font-size: 12px;
+            letter-spacing: 1px;
+            font-weight: bold;
+        }
+
+        .about {
+            border-top: 1px solid #ccc;
+            margin-top: 40px;
+            padding-top: 20px;
+        }
+
+        @media (max-width: 800px) {
+            .category-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .category-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-    <header>
-        <h1>The Math Teacher's AI Library</h1>
-        <p>Think deeper. Plan purposefully. Teach responsively.</p>
-    </header>
+<nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="library.html">Prompt Library</a>
+    <a href="#responsible-ai">Responsible AI</a>
+    <a href="#about">About</a>
+</nav>
 
-    <main>
-        <h2>Welcome to the Library</h2>
-        <p>A free collection of AI super prompts designed to help mathematics educators strengthen their mathematical understanding, instructional planning, and responsive teaching.</p>
+<header>
+    <div class="eyebrow">
+        A FREE RESOURCE FOR MATHEMATICS EDUCATORS
+    </div>
+
+    <h1>The Math Teacher's AI Library</h1>
+
+    <p>Think deeper. Plan purposefully. Teach responsively.</p>
+</header>
+
+<main>
+
+    <section class="intro">
+
+        <span class="section-label">
+            BUILT FOR MATHEMATICS EDUCATORS
+        </span>
+
+        <h2>Better Prompts. Deeper Thinking. Stronger Instruction.</h2>
+
+        <p>This free library of AI super prompts is designed to help mathematics teachers strengthen their mathematical understanding, make purposeful instructional decisions and respond effectively to student thinking.</p>
+
+        <p>More than a collection of lesson-planning shortcuts, these prompts are designed to support the thinking behind effective mathematics instruction.</p>
+
+        <a class="action-button" href="library.html">
+            Browse All Super Prompts
+        </a>
+
+    </section>
+
+    <section id="categories">
 
         <h2>Explore the Library</h2>
-        <ul>
-            
-<li>
-    <a href="mathematical-understanding.html" style="color: inherit; text-decoration: none; display: block;">
-        Mathematical Understanding
-    </a>
-</li>
 
-            <li>Instructional Planning</li>
-            <li>Mathematical Discourse</li>
-            <li>Assessment and Data Analysis</li>
-            <li>Intervention and Enrichment</li>
-            <li>Professional Growth</li>
-        </ul>
-    </main>
+        <div class="category-grid">
 
-    <footer>
-        <p>Created by Tashalie Nelson Sleugh</p>
-    </footer>
+            <a class="category-card" href="library.html?category=Mathematical%20Understanding">
+                <div class="category-icon" aria-hidden="true">&#8730;</div>
+                <h3>Mathematical Understanding</h3>
+                <p>Explore mathematical concepts, alternative strategies, representations and student thinking.</p>
+                <span class="category-count">Explore collection &rarr;</span>
+            </a>
+
+            <a class="category-card" href="library.html?category=Instructional%20Planning">
+                <div class="category-icon" aria-hidden="true">&#9998;</div>
+                <h3>Instructional Planning</h3>
+                <p>Design purposeful lessons, meaningful stations and rigorous learning experiences.</p>
+                <span class="category-count">Explore collection &rarr;</span>
+            </a>
+
+            <a class="category-card" href="library.html?category=Mathematical%20Discourse">
+                <div class="category-icon" aria-hidden="true">&#128172;</div>
+                <h3>Mathematical Discourse</h3>
+                <p>Strengthen questioning, purposeful monitoring and mathematical discussions.</p>
+                <span class="category-count">Explore collection &rarr;</span>
+            </a>
+
+            <a class="category-card" href="library.html?category=Assessment%20and%20Data%20Analysis">
+                <div class="category-icon" aria-hidden="true">&#128202;</div>
+                <h3>Assessment and Data Analysis</h3>
+                <p>Interpret student evidence, investigate misconceptions and plan instructional responses.</p>
+                <span class="category-count">Explore collection &rarr;</span>
+            </a>
+
+            <a class="category-card" href="library.html?category=Intervention%20and%20Enrichment">
+                <div class="category-icon" aria-hidden="true">&#127919;</div>
+                <h3>Intervention and Enrichment</h3>
+                <p>Address learning gaps, support mathematical understanding and extend student thinking.</p>
+                <span class="category-count">Explore collection &rarr;</span>
+            </a>
+
+            <a class="category-card" href="library.html?category=Professional%20Growth">
+                <div class="category-icon" aria-hidden="true">&#8599;</div>
+                <h3>Professional Growth</h3>
+                <p>Reflect on instruction, rehearse teaching decisions and strengthen professional practice.</p>
+                <span class="category-count">Explore collection &rarr;</span>
+            </a>
+
+        </div>
+
+    </section>
+
+    <section class="featured">
+
+        <span class="section-label">
+            FEATURED SUPER PROMPT
+        </span>
+
+        <h2>Beyond the Teacher's Edition</h2>
+
+        <h3>Anticipating and Responding to Student Thinking</h3>
+
+        <p>What happens when a student solves a problem differently from the textbook? Prepare to recognize alternative strategies, investigate misconceptions and respond purposefully to unexpected mathematical thinking.</p>
+
+        <a class="action-button" href="mathematical-understanding.html">
+            Explore Featured Prompt
+        </a>
+
+    </section>
+
+    <section id="responsible-ai" class="notice">
+
+        <h2>Responsible AI Use</h2>
+
+        <p>AI should support professional thinking, not replace it.</p>
+
+        <ol>
+            <li>Verify mathematical calculations and explanations.</li>
+            <li>Protect student privacy and use anonymized information.</li>
+            <li>Follow your school and district AI policies.</li>
+            <li>Evaluate recommendations against your learning objectives.</li>
+            <li>Use classroom evidence and professional judgment to guide instructional decisions.</li>
+        </ol>
+
+    </section>
+
+    <section id="about" class="about">
+
+        <span class="section-label">ABOUT THE CREATOR</span>
+
+        <h2>Tashalie Nelson Sleugh</h2>
+
+        <p>I am a mathematics educator and instructional coach with an interest in strengthening mathematical understanding, responsive teaching and purposeful instructional practice.</p>
+
+        <p>The Math Teacher's AI Library grew out of a practical question: How can AI help teachers become better prepared for the mathematical thinking students bring into their classrooms?</p>
+
+        <p>This library is an evolving collection of free resources designed to help educators explore that question and use AI thoughtfully in their professional practice.</p>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>The Math Teacher's AI Library</p>
+    <p>Created by Tashalie Nelson Sleugh</p>
+    <p>Free access for mathematics educators.</p>
+</footer>
 
 </body>
 </html>
